@@ -1,0 +1,8 @@
+# Java compiled files
+*.class
+
+# IntelliJ files
+.idea/
+
+# VS Code workspace settings
+.vscode/
