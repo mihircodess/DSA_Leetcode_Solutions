@@ -15,4 +15,16 @@ It has all the Leetcode solutions of the DSA questions i solved during my DSA pr
 |  |
 | ------- |
 | [0078-subsets](https://github.com/mihircodess/DSA_Leetcode_Solutions/tree/master/0078-subsets) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/mihircodess/DSA_Leetcode_Solutions/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/mihircodess/DSA_Leetcode_Solutions/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/mihircodess/DSA_Leetcode_Solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
