@@ -1,6 +1,6 @@
 class Solution {
     private boolean isValid(String str) {
-        Stack<Character> stack = new Stack<>();
+        Deque<Character> stack = new ArrayDeque<>();
 
         for (int i = 0; i < str.length(); i++) {
             char ch = str.charAt(i);
@@ -9,7 +9,6 @@ class Solution {
                 stack.push(ch);
             } 
             else {
-                // Closing bracket with no matching opening bracket
                 if (stack.isEmpty()) {
                     return false;
                 }
@@ -17,9 +16,30 @@ class Solution {
             }
         }
 
-        // Valid only if every opening bracket was matched and popped
         return stack.isEmpty();
     }
+    
+    // private boolean isValid(String str) {
+    //     Stack<Character> stack = new Stack<>();
+
+    //     for (int i = 0; i < str.length(); i++) {
+    //         char ch = str.charAt(i);
+
+    //         if (ch == '(') {
+    //             stack.push(ch);
+    //         } 
+    //         else {
+    //             // Closing bracket with no matching opening bracket
+    //             if (stack.isEmpty()) {
+    //                 return false;
+    //             }
+    //             stack.pop();
+    //         }
+    //     }
+
+        // Valid only if every opening bracket was matched and popped
+    //        return stack.isEmpty();
+    //    }
     
     private void solve(StringBuilder curr, int n, List result) {
         if(curr.length() == 2*n) {
