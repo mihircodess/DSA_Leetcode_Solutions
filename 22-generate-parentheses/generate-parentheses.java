@@ -1,19 +1,24 @@
 class Solution {
     private boolean isValid(String str) {
-        int count = 0;
+        Stack<Character> stack = new Stack<>();
+
         for (int i = 0; i < str.length(); i++) {
             char ch = str.charAt(i);
+
             if (ch == '(') {
-                count++;
+                stack.push(ch);
             } 
             else {
-                count--;
-            }
-            if (count < 0) {
-                return false;
+                // Closing bracket with no matching opening bracket
+                if (stack.isEmpty()) {
+                    return false;
+                }
+                stack.pop();
             }
         }
-        return count == 0;
+
+        // Valid only if every opening bracket was matched and popped
+        return stack.isEmpty();
     }
     
     private void solve(StringBuilder curr, int n, List result) {
